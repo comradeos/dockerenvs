@@ -195,7 +195,7 @@ services:
     ports:
       - 7014:9092
     volumes:
-      - ./data/kafka:/bitnami/kafka
+      - ./data/kafka:/soldevelo/kafka
     hostname: kafka
     tty: true
     depends_on:
